@@ -477,6 +477,15 @@ button:focus-visible {
     margin-bottom: 0.6rem;
 }
 
+.project_link {
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    /* text-transform: uppercase; */
+    color: var(--color-text);
+    margin-bottom: 0.6rem;
+    display: block;
+}
+
 .tech_pills {
     display: flex;
     flex-wrap: wrap;

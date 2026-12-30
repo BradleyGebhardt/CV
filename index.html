@@ -303,6 +303,56 @@
               <li>AI Agent Pipelines</li>
             </ul>
           </li>
+
+          <li class="project_card">
+            <h3>Rust script for creating and ensuring uniqueness in product SKUs</h3>
+
+            <a class="project_link" href="https://github.com/BradleyGebhardt/packout-stock">
+              Repo: https://github.com/BradleyGebhardt/packout-stock
+            </a>
+
+            <p>
+              Created a simple script that allowed us to create unique SKUs for market
+              stock for a packout market. The stock is setup in a TOML file for a central
+              place to manage them, with single items and a matrix syntax for looping over
+              multiple items. The script warns if any SKUs collide allowing you to go through
+              fix there before re-running and getting a final output spreadsheet of all the
+              products.
+            </p>
+
+            <h4>Technologies used</h4>
+            <ul class="tech_pills">
+              <li>Rust</li>
+              <li>Serde</li>
+              <li>TOML</li>
+            </ul>
+          </li>
+
+          <li class="project_card">
+            <h3>Rust program for reading and filtering the MTGJson AllPrintings list</h3>
+
+            <a class="project_link" href="https://github.com/BradleyGebhardt/mtg-engine">
+              Repo: https://github.com/BradleyGebhardt/mtg-engine
+            </a>
+
+            <p>
+              The main project I used to begin learning Rust, alongside some more advanced concepts
+              like ASTs for creating and parsing a custom syntax. In this case a filter syntax for
+              Magic the Gathering cards. GTK is used to spin up a native window in order to test out
+              and gain some familiarity with integrating a native GUI into the application.
+            </p>
+
+            <h4>Technologies used</h4>
+            <ul class="tech_pills">
+              <li>Rust</li>
+              <li>Serde</li>
+              <li>Sqlite</li>
+              <li>
+                <a href="https://mtgjson.com/">MTGJSON</a>
+              </li>
+              <li>GTK</li>
+            </ul>
+          </li>
         </ul>
       </section>
     </div>
